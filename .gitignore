@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# PyInstaller
+*.spec
+*.manifest
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# App data (generated at runtime)
+data/history.json
+data/*.json
+
+# Demucs/Hugging Face cache (downloaded models)
+.cache/huggingface/
+.cache/torch/
+
+# Installer output
+installer/*.exe
+installer/*.txt
+
+# Large binary resources
+resources/ffmpeg/
+
+# Temp files
+*.tmp
+*.bak

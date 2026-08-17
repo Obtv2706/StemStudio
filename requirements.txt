@@ -1,0 +1,10 @@
+PySide6>=6.6.0
+torch>=2.0.0
+torchaudio>=2.0.0
+demucs>=4.0.0
+numpy>=1.24.0
+pydub>=0.25.1
+soundfile>=0.12.0
+pyinstaller>=6.0.0
+requests>=2.31.0
+yt-dlp>=2024.1.0
